@@ -264,3 +264,31 @@ a {
 /* line 393, scss/style.scss */
 h3.presentation-card__name, h4.presentation-card__ocupation {
   font-size: 20px; }
+#arbol{
+  color: white;
+    filter: opacity(0);
+    background-color: rgba(0, 0, 0, 0.75);
+    /* background-image: url(/imagenes/iri.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat; */
+    backdrop-filter: contrast(0.5);
+    line-height: 1.5;
+    padding: 1rem;
+    font-family: sans-serif;
+    transition: filter .5s;
+}
+
+
+#cora{
+  color: white;
+    filter: opacity(0);
+    background-color: rgba(0, 0, 0, 0.75);
+    /* background-image: url(/imagenes/iri.jpeg);
+    background-size: contain;
+    background-repeat: no-repeat; */
+    backdrop-filter: contrast(0.5);
+    line-height: 1.5;
+    padding: 1rem;
+    font-family: sans-serif;
+    transition: filter .5s;
+}
